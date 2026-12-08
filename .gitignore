@@ -1,0 +1,44 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ===== 虛擬環境 =====
+venv/
+.venv/
+env/
+
+# ===== 環境變數與金鑰 =====
+.env
+.env.*
+
+# ===== IDE / 編輯器 =====
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== 模型權重（檔案大，請另外下載） =====
+*.pt
+*.onnx
+*.engine
+
+# ===== 訓練輸出 =====
+runs/
+
+# ===== 資料集與原始圖片（檔案多又大，請另外下載） =====
+.raw/
+images/
+labels/
+Pills_Detection_0.6/
+Pills_Detection_v2/
+*.zip
+
+# ===== 其他 =====
+*.log
+*_old.py

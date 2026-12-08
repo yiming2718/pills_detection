@@ -1,0 +1,9 @@
+# 依照 pills_detection_app.py 實際用到的套件列出
+# tkinter 是 Python 內建的，不用另外安裝
+
+ultralytics>=8.4.0      # YOLO 模型（8.4.0 起支援 YOLO26，舊的 YOLOv8 權重也能用）
+opencv-python>=4.8      # 讀取攝影機畫面、畫框
+Pillow>=10.0            # 把影像轉給 Tkinter 顯示
+
+# PyTorch 會隨 ultralytics 自動安裝 CPU 版
+# 想用顯示卡（NVIDIA GPU）訓練的話，請先到 https://pytorch.org 依照 CUDA 版本裝好 torch，再安裝這個檔案
